@@ -1,0 +1,50 @@
+---
+title: "Modèles linéaires généralisés"
+author: "___"
+date: "___"
+format: html
+editor: visual
+---
+
+<!--# Attention: vg dénombre les ovocytes n'ayant pas maturés. -->
+
+## Analyse
+
+<!--% Importez le tableau `ovocyte.csv` et assignez-le à `ovo`. Vérifiez le type des variables. -->
+
+```{r import}
+
+```
+
+<!-- Réalisez un tableau et un graphique pertinent montrant la proportion d'ovocytes ayant maturé en fonction de la concentration d'hypoxanthine. -->
+
+```{r tab}
+
+```
+
+```{r plot}
+
+```
+
+<!-% Interprétez le tableau et le graphique ci-dessus en 3 à 4 phrases maximum. -->
+
+<!-- Réalisez un modèle linéaire généralisé de la maturation des ovocytes en fonction de l'hypoxanthine. Étudiez le résumé du modèle. -->
+
+```{r glm}
+
+```
+
+<!-- Interprétez le modèle ci-dessus en 3 à 5 phrases maximum. -->
+
+<!-- Réalisez un graphique qui montre les données et le modèle ajusté. -->
+
+```{r plot_glm}
+
+```
+
+<!-- Interprétez ce graphique en 1 phrase. -->
+
+
+# Discussion et conclusions
+
+<!-- Discutez vos résultats et apportez des conclusions ici en 2 à 3 phrases maximum. -->

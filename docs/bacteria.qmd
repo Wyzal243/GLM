@@ -1,0 +1,55 @@
+---
+title: "Modèles linéaires généralisés"
+author: "___"
+date: "___"
+format: html
+editor: visual
+---
+
+```{r setup}
+
+```
+
+```{r import_data}
+
+```
+
+<!--Décrivez votre jeu de données (graphique et/ou tableau).-->
+
+```{r graphique}
+
+```
+
+<!--Réalisez votre glm.-->
+
+```{r glm}
+
+```
+<!--Discutez les résultats obtenus-->
+
+<!--Simplifiez votre modèle si nécessaire-->
+
+```{r glm2}
+
+```
+
+<!--Comparez vos modèles si nécessaire-->
+
+```{r anova1}
+
+```
+
+<!--Discutez les résultats obtenus-->
+
+```{r glm3}
+
+```
+
+<!--Comparez vos modèles si nécessaire-->
+
+```{r anova2}
+
+```
+
+<!--Discutez les résultats obtenus-->
+
