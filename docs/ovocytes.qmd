@@ -13,20 +13,28 @@ editor: visual
 <!--% Importez le tableau `ovocyte.csv` et assignez-le à `ovo`. Vérifiez le type des variables. -->
 
 ```{r import}
-
+"../data/ovocyte.csv" -> ovo
+read.csv(ovo)
 ```
 
 <!-- Réalisez un tableau et un graphique pertinent montrant la proportion d'ovocytes ayant maturé en fonction de la concentration d'hypoxanthine. -->
 
 ```{r tab}
 
+tab <- ovo
+  
+
 ```
 
 ```{r plot}
-
+library(ggtext)
+chart(data = ovo, conc_mM ~ vg) + 
+  geom_jitter(na.rm = TRUE) + 
+  ggtitle(
+    "la proportion d'ovocytes ayant maturé en fonction de la concentration d'hypoxanthine")
 ```
 
-<!-% Interprétez le tableau et le graphique ci-dessus en 3 à 4 phrases maximum. -->
+\<!-% Interprétez le tableau et le graphique ci-dessus en 3 à 4 phrases maximum. --\>
 
 <!-- Réalisez un modèle linéaire généralisé de la maturation des ovocytes en fonction de l'hypoxanthine. Étudiez le résumé du modèle. -->
 
@@ -43,7 +51,6 @@ editor: visual
 ```
 
 <!-- Interprétez ce graphique en 1 phrase. -->
-
 
 # Discussion et conclusions
 

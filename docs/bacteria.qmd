@@ -7,11 +7,11 @@ editor: visual
 ---
 
 ```{r setup}
-
+r:s
 ```
 
 ```{r import_data}
-
+read( package = "MASS")
 ```
 
 <!--Décrivez votre jeu de données (graphique et/ou tableau).-->
@@ -25,6 +25,7 @@ editor: visual
 ```{r glm}
 
 ```
+
 <!--Discutez les résultats obtenus-->
 
 <!--Simplifiez votre modèle si nécessaire-->
@@ -52,4 +53,3 @@ editor: visual
 ```
 
 <!--Discutez les résultats obtenus-->
-
