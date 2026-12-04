@@ -13,15 +13,18 @@ editor: visual
 <!--% Importez le tableau `ovocyte.csv` et assignez-le à `ovo`. Vérifiez le type des variables. -->
 
 ```{r import}
+SciViews::R ("model")
 "../data/ovocyte.csv" -> ovo
 read.csv(ovo)
+
+
+
 ```
 
 <!-- Réalisez un tableau et un graphique pertinent montrant la proportion d'ovocytes ayant maturé en fonction de la concentration d'hypoxanthine. -->
 
 ```{r tab}
-
-tab <- ovo
+ tab
   
 
 ```

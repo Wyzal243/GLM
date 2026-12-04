@@ -7,11 +7,11 @@ editor: visual
 ---
 
 ```{r setup}
-r:s
+SciViews::R ("model")
 ```
 
 ```{r import_data}
-read( package = "MASS")
+bacteria <- read("bacteria", package = "MASS")
 ```
 
 <!--Décrivez votre jeu de données (graphique et/ou tableau).-->
