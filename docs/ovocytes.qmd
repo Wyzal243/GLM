@@ -16,22 +16,33 @@ editor: visual
 SciViews::R ("model")
 "../data/ovocyte.csv" -> ovo
 read.csv(ovo)
-
-
-
+ovo <- read.table("../data/ovocyte.csv", header = TRUE)
+ovo <- labelize(ovo,
+                     label = list(
+                       conc_mM ="concentrations en hypoxanthine",
+                       vg ="vésicule germinale",
+                       tot = "nombre total d'ovocytes dénombrés"),
+                     units = list(
+                       conc_mM = "mM"))
+mutate(ovo,ovomat =tot-vg)-> ovo
+ovo <- labelize(ovo,
+                label = list(
+                  ovomat ="ovocyte maturé"
+                  ))
+               
 ```
 
 <!-- Réalisez un tableau et un graphique pertinent montrant la proportion d'ovocytes ayant maturé en fonction de la concentration d'hypoxanthine. -->
 
 ```{r tab}
- tab
+skimr::skim(ovo)
   
 
 ```
 
 ```{r plot}
 library(ggtext)
-chart(data = ovo, conc_mM ~ vg) + 
+chart(data = ovo, ovomat ~ conc_mM) + 
   geom_jitter(na.rm = TRUE) + 
   ggtitle(
     "la proportion d'ovocytes ayant maturé en fonction de la concentration d'hypoxanthine")
@@ -42,7 +53,7 @@ chart(data = ovo, conc_mM ~ vg) +
 <!-- Réalisez un modèle linéaire généralisé de la maturation des ovocytes en fonction de l'hypoxanthine. Étudiez le résumé du modèle. -->
 
 ```{r glm}
-
+ovo_glm <- glm(data=ovo, ovomat ~ conc_mM, family = poisson(link="log"))
 ```
 
 <!-- Interprétez le modèle ci-dessus en 3 à 5 phrases maximum. -->
@@ -50,7 +61,7 @@ chart(data = ovo, conc_mM ~ vg) +
 <!-- Réalisez un graphique qui montre les données et le modèle ajusté. -->
 
 ```{r plot_glm}
-
+chart(ovo_glm)
 ```
 
 <!-- Interprétez ce graphique en 1 phrase. -->
